@@ -58,8 +58,8 @@ Applicazione console C# per conversioni tra decimale, binario, esadecimale e tes
 ### 🚪 [Cancello Automatico](https://github.com/raffaelevitale/Cancello_Automa_Telecomunicazioni)
 Progetto di telecomunicazioni per automazione cancello (JavaScript)
 
-### 🤖 [Progetto Robot](https://github.com/raffaelevitale/Progetto_EdCivica_Robot)
-Progetto di Educazione Civica su robotica e tecnologia
+### 🤖 [App Orario IOS](https://github.com/raffaelevitale/Orario)
+Applicazione iOS per la gestione dell'orario scolastico
 
 ---
 
