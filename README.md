@@ -55,8 +55,8 @@ Raccolta di utility e strumenti sviluppati durante il percorso scolastico
 ### 🔄 [ConversionUtility](https://github.com/raffaelevitale/ConversionUtility-CSharp-Console)
 Applicazione console C# per conversioni tra decimale, binario, esadecimale e testo
 
-### 🚪 [Cancello Automatico](https://github.com/raffaelevitale/Cancello_Automa_Telecomunicazioni)
-Progetto di telecomunicazioni per automazione cancello (JavaScript)
+### 🚪 [ORARIO PWA]([https://github.com/raffaelevitale/Cancello_Automa_Telecomunicazioni](https://github.com/raffaelevitale/Orario_PWA))
+Applicazione PWA per la gestione dell'orario scolastico
 
 ### 🤖 [App Orario IOS](https://github.com/raffaelevitale/Orario)
 Applicazione iOS per la gestione dell'orario scolastico
